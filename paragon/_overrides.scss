@@ -1,0 +1,22 @@
+// Engage@EMPath 2026 redesign - loaded AFTER Paragon core in every MFE.
+// Rules here cover what Paragon variables cannot reach. Keep selectors
+// minimal and verified against the deployed MFE DOM (see repo docs).
+
+// Global chrome ------------------------------------------------------
+body {
+  font-family: 'Nunito Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+// Header: white bar with hairline border per design
+.site-header-desktop,
+.site-header-mobile {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e9e6;
+  box-shadow: none;
+}
+
+// Placeholder sections - filled in per-surface during the redesign
+// implementation pass (dashboard, learning, profile, account chrome
+// live in the injected EmpathChrome stylesheet, not here, when they
+// need DOM-verified selectors).

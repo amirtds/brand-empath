@@ -1,0 +1,88 @@
+// Engage@EMPath 2026 redesign - Paragon (v22 SCSS era) variable overrides.
+// Loaded BEFORE Paragon core in every MFE:
+//   @import "~@edx/brand/paragon/fonts";
+//   @import "~@edx/brand/paragon/variables";
+//   @import "~@edx/paragon/scss/core/core";
+//   @import "~@edx/brand/paragon/overrides";
+
+// ------------------------------------------------------------------
+// Design tokens (single source: redesign-2026/designSpec.md)
+// ------------------------------------------------------------------
+$empath-forest: #0b1f1c;
+$empath-forest-deep: #122a26;
+$empath-ink: #142e2a;
+$empath-nav-ink: #1d3a36;
+$empath-text: #33453f;
+$empath-text-link-ink: #33504b;
+$empath-text-soft: #4a5a56;
+$empath-text-muted: #5a6a66;
+$empath-text-faint: #7c8a85;
+$empath-text-faintest: #8a938f;
+$empath-text-disabled: #a5aca7;
+
+$empath-teal: #3f8e7e;
+$empath-teal-hover: #2f7566;
+$empath-teal-deep: #2f7c6d;
+$empath-teal-bright: #56b3a1;
+$empath-teal-light: #7fcdbc;
+$empath-teal-tint: #e6f2ee;
+$empath-teal-tint-border: #cfe5de;
+
+$empath-rose: #bc4d58;
+$empath-rose-hover: #a53f4a;
+$empath-rose-text: #b04c4e;
+$empath-rose-tint: #fbeeee;
+$empath-rose-tint-border: #f2d9d9;
+
+$empath-frame: #eceae5;
+$empath-paper: #f7f6f2;
+$empath-raised: #fbfaf7;
+$empath-neutral-tint: #f1efe8;
+$empath-chip: #eceae2;
+
+$empath-header-line: #e5e9e6;
+$empath-card-border: #e4e1d7;
+$empath-footer-line: #e6e3da;
+$empath-divider: #f0eee6;
+$empath-outline-border: #d6d2c6;
+
+// ------------------------------------------------------------------
+// Paragon / Bootstrap theme mapping
+// ------------------------------------------------------------------
+// Color system
+$primary: $empath-teal;
+$brand: $empath-rose;
+$secondary: $empath-text-muted;
+$success: $empath-teal-deep;
+$info: $empath-teal-bright;
+$danger: $empath-rose;
+$dark: $empath-ink;
+$light: $empath-neutral-tint;
+
+// Body / typography
+$body-bg: $empath-paper;
+$body-color: $empath-text;
+$font-family-sans-serif: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-family-base: $font-family-sans-serif;
+$headings-color: $empath-ink;
+$headings-font-weight: 800;
+
+// Links
+$link-color: $empath-teal;
+$link-hover-color: $empath-teal-hover;
+
+// Buttons: pill shape per the design system
+$btn-border-radius: 25rem;
+$btn-border-radius-sm: 25rem;
+$btn-border-radius-lg: 25rem;
+$btn-font-weight: 700;
+
+// Inputs keep soft (not pill) radii
+$input-border-radius: 0.5625rem;
+$input-border-radius-sm: 0.5rem;
+$input-border-radius-lg: 0.625rem;
+
+// Cards / containers
+$border-radius: 0.5rem;
+$card-border-radius: 1rem;
+$card-border-color: $empath-card-border;

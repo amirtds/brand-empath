@@ -1,0 +1,11 @@
+{
+  "name": "@cubite/brand-empath",
+  "version": "1.0.0",
+  "description": "Engage@EMPath brand package for Open edX MFEs (2026 redesign). Installed as @edx/brand.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amirtds/brand-empath.git"
+  },
+  "author": "Cubite",
+  "license": "AGPL-3.0"
+}
